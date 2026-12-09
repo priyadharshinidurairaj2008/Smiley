@@ -1,4 +1,4 @@
-<img width="1912" height="954" alt="{50111A98-2F71-4BB6-9FF6-4397559C49CC}" src="https://github.com/user-attachments/assets/1c2b1891-0a1f-42b7-87e2-b5cd6dcecb57" /># Ex07 Smiley Drawing using HTML5 Canvas
+## Ex07 Smiley Drawing using HTML5 Canvas
 ## Date:09/12/2026
 ## Reg.no:26018361
 ## AIM:

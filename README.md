@@ -244,10 +244,10 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## OUTPUT
 <img width="1121" height="309" alt="Screenshot 2026-12-09 144054" src="https://github.com/user-attachments/assets/4e44235d-2c82-4ffe-a057-c99ae9620acf" />
-<img width="1893" height="904" alt="{52A30B64-E86F-4EB7-8A1D-2FBDAC1766D5}" src="https://github.com/user-attachments/assets/78a02b92-ca29-4ada-bcf8-063b515ac950" />
+<img width="1893" height="904" alt="{52A30B64-E86F-4EB7-8A1D-2FBDAC1766D5}" src="https://github.com/user-attachments/assets/78a02b92-ca29-4ada-bcf8-063b515ac950"/>
 
 
-<img width="1920" height="939" alt="Screenshot 2026-12-09 140622" src="https://github.com/user-attachments/assets/06b5eeb2-d16a-4010-a128-53c5fe1fca2b" />
+
 
 
 ## RESULT
